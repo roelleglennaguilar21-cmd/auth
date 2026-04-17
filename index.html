@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-container">
+
+<h2 id="welcome"></h2>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<script>
+
+const user=localStorage.getItem("username");
+
+document.getElementById("welcome").innerText="Welcome "+user;
+
+function logout(){
+
+localStorage.removeItem("username");
+localStorage.removeItem("password");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>
